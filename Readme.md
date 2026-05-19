@@ -70,8 +70,8 @@ The best-performing model is selected based on accuracy.
 ## 🚀 How to Run the Project
 
 ```bash
-# Install dependencies
-pip install -r requirements.txt
+
+
 
 # Run dataset generation 
 python datagenerator.py
